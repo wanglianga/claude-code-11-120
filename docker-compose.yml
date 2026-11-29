@@ -1,0 +1,8 @@
+services:
+  score-workbench:
+    build: .
+    image: score-workbench:1.0.0
+    container_name: score-workbench
+    ports:
+      - "8080:80"
+    restart: unless-stopped
